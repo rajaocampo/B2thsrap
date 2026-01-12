@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kusina Filipina</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        line-height: 1.4;
+        color: #333;
+        background: #ffd8bd;
+    }
+    a {
+        text-decoration: none; 
+        color: inherit; 
+    }
+    nav {
+        background: #f7d800;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 40px;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+    }
+    nav .logo {
+        font-size: 22px;
+        font-weight: bold;
+    }
+    nav ul {
+        list-style: none;
+        display: flex;
+        gap: 25px;
+        margin: 0;
+    }
+    nav ul li {
+        font-size: 16px; 
+    }
+    .hero {
+        background-image: url('fe2ad855-53b6-4efb-9ee1-48d2d43a5660.jpg');
+        width: 98%;
+        background-size: cover;
+        background-position: center;
+        padding: 4rem 1rem;
+        text-align: center;
+    }
+    .hero h1 { 
+        font-size: 60px;
+        margin: 0; 
+    }
+    .hero h2 { 
+        font-size: 28px;
+        margin-top: -10px; 
+    }
+    .search-bar {
+        max-width: 500px;
+        margin: 25px auto 0;
+        display: flex;
+        background: white;
+        border: 2px solid black;
+        border-radius: 5px;
+        height: 45px;
+    }
+    .search-bar input {
+        flex: 1;
+        padding: 10px 15px;
+        border: none;
+        font-size: 18px;
+        outline: none;
+    }
+    .search-bar button {
+        width: 45px;
+        border: none;
+        background: white;
+        font-size: 18px;
+        cursor: pointer;
+    }
+    .wrapper {
+        max-width: 1250px;
+        margin: 0 auto;
+        padding: 25px 1rem 50px;
+    }
+    .section-title {
+        background: #ff7f2a;
+        padding: 15px 30px;
+        font-size: 28px;
+        font-weight: bold;
+        color: black;
+        margin: 0 0 30px;
+    }
+    .pair {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin: 40px 0;
+    }
+    .star {
+        font-size: 120px;
+        color: #ff8b3e;
+        opacity: 0.9;
+        flex: 1;
+        text-align: center;
+    }
+    .recipe-card {
+        width: 48%;
+        background: white;
+        border-radius: 25px;
+        display: flex;
+        padding: 15px;
+        gap: 20px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .recipe-card img {
+        width: 140px;
+        height: 140px;
+        border-radius: 18px;
+        object-fit: cover;
+    }
+    .recipe-text h3 {
+        margin: 0 0 10px;
+        font-size: 26px;
+        font-weight: bold;
+    }
+    .recipe-text p {
+        font-size: 15px;
+        color: #555;
+    }
+    footer {
+        background: #ffeb3b;
+        padding: 25px 1rem;
+        text-align: center;
+        font-size: 26px;
+        font-weight: bold;
+        color: black;
+    }
+    @media (max-width: 820px) {
+        .pair {
+            flex-direction: column;
+            gap: 10px;
+        }
+        .recipe-card {
+            width: 100%;
+            flex-direction: column;
+            text-align: center;
+        }
+        .recipe-card img {
+            width: 200px;
+            height: 200px;
+            margin: 0 auto;
+        }
+        .star {
+            order: -1;
+            font-size: 80px;
+        }
+        nav ul {
+            gap: 10px;
+        }
+        .hero h1 { font-size: 45px; }
+        .hero h2 { font-size: 22px; }
+        .search-bar {
+            width: 90%;
+            height: 40px;
+        }
+        .search-bar input { font-size: 16px; }
+    }
+    @media (max-width: 500px) {
+        .star { font-size: 65px; }
+        .recipe-card img { width: 170px; height: 170px; }
+        nav { padding: 10px 20px; }
+    }
+</style>
+</head>
+<body>
+<nav>
+    <div class="logo">KF</div>
+    <ul>
+        <li><a href="pageone.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="feedback.html">Feedback</a></li>
+    </ul>
+</nav>
+<section class="hero">
+    <h1>Kusina</h1>
+    <h2>Filipina</h2>
+    <div class="search-bar">
+        <input type="text" placeholder="Search recipes...">
+        <button>🔍</button>
+    </div>
+</section>
+<div class="wrapper">
+    <div class="section-title">Classic Pinoy Favourites</div>
+    <div class="pair">
+        <div class="recipe-card">
+            <img src="25f46af5-19c6-4c98-9e6a-c79d14d73a58.jpg" alt="Sinigang">
+            <div class="recipe-text">
+                <h3>Sinigang</h3>
+                <p>A flavorful and tangy Filipino soup known for its sour broth, made with tamarind and tomatoes.</p>
+            </div>
+        </div>
+        <div class="star">★</div>
+    </div>
+    <div class="pair">
+        <div class="star">★</div>
+        <div class="recipe-card">
+            <img src="5c4eeeef-af31-48f0-90bd-9fca1f3d10b3.jpg" alt="Menudo">
+            <div class="recipe-text">
+                <h3>Menudo</h3>
+                <p>A rich stew with pork, liver, potatoes, carrots, bell peppers, and raisins in tomato sauce.</p>
+            </div>
+        </div>
+    </div>
+    <div class="pair">
+        <div class="recipe-card">
+            <img src="b485f3b1-7a8d-4143-be85-b0600090376b.jpg" alt="Adobo">
+            <div class="recipe-text">
+                <h3>Adobo</h3>
+                <p>A savory Filipino dish braised in vinegar and soy sauce — flavorful, tangy, and iconic.</p>
+            </div>
+        </div>
+        <div class="star">★</div>
+    </div>
+    <div class="pair">
+        <div class="star">★</div>
+        <div class="recipe-card">
+            <img src="ed2b285a-4402-4bf0-a769-9c673b409899.jpg" alt="Sisig">
+            <div class="recipe-text">
+                <h3>Sisig</h3>
+                <p>A sizzling Filipino dish made from chopped pork with spicy, tangy flavor.</p>
+            </div>
+        </div>
+    </div>
+</div>
+<footer>
+    Mga Panlasang Pinoy Recipes
+</footer>
+</body>
+</html>
